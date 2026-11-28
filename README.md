@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Lishika 👋 — full-stack developer, ML engineer, systems builder, competitive programmer" />
+  <a href="https://github.com/Sage9643"><img src="./assets/header.svg" width="100%" alt="Hi, I'm Lishika 👋 — full-stack developer, ML engineer, systems builder, competitive programmer" /></a>
 </p>
 
 <p align="center">
@@ -42,54 +42,54 @@
   <tr>
     <td align="center" width="170"><b>💻 Programming<br/>Languages</b></td>
     <td>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40"/>
+      <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40"/></a>
     </td>
   </tr>
   <tr>
     <td align="center"><b>🌐 Web &amp;<br/>Backend</b></td>
     <td>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" alt="Chrome Extensions" title="Chrome Extensions" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40"/>
+      <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" alt="Chrome Extensions" title="Chrome Extensions" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40"/></a>
     </td>
   </tr>
   <tr>
     <td align="center"><b>🤖 AI-ML</b></td>
     <td>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/>
-      <img src="https://github.com/user-attachments/assets/88ddeaaa-b619-4e03-b2ad-73d47cae1f46" alt="AI-ML tool" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="40" height="40"/>
-      <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" title="TensorFlow" width="40" height="40"/>
+      <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://github.com/user-attachments/assets/88ddeaaa-b619-4e03-b2ad-73d47cae1f46" alt="AI-ML tool" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" title="TensorFlow" width="40" height="40"/></a>
     </td>
   </tr>
   <tr>
     <td align="center"><b>🗄️ Data &amp;<br/>Infra</b></td>
     <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" title="RabbitMQ" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB" width="40" height="40"/>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" title="RabbitMQ" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB" width="40" height="40"/></a>
     </td>
   </tr>
   <tr>
     <td align="center"><b>🧰 Developer<br/>Tools</b></td>
     <td>
-      <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" title="Git" width="40" height="40"/>
-      <img src="https://github.com/user-attachments/assets/577d71bc-8edf-42f9-bf78-a552ee6de281" alt="GitHub" title="GitHub" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="40" height="40"/>
-      <img src="https://github.com/user-attachments/assets/0bb1877b-4907-4afd-bd25-e99c1a3b9f0f" alt="Canva" title="Canva" width="40" height="40"/>
+      <a href="https://github.com/Sage9643"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" title="Git" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://github.com/user-attachments/assets/577d71bc-8edf-42f9-bf78-a552ee6de281" alt="GitHub" title="GitHub" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="40" height="40"/></a>
+      <a href="https://github.com/Sage9643"><img src="https://github.com/user-attachments/assets/0bb1877b-4907-4afd-bd25-e99c1a3b9f0f" alt="Canva" title="Canva" width="40" height="40"/></a>
     </td>
   </tr>
 </table>
@@ -119,20 +119,20 @@
 
 ---
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="40" height="40" align="center" alt="" /> GitHub Stats
+## <a href="https://github.com/Sage9643"><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="40" height="40" align="center" alt="" /></a> GitHub Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Sage9643/Sage9643/output/player-card.svg" width="100%" alt="GitHub player card: level, XP, contribution stats, streaks and achievements" />
+  <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/Sage9643/Sage9643/output/player-card.svg" width="100%" alt="GitHub player card: level, XP, contribution stats, streaks and achievements" /></a>
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Sage9643/Sage9643/output/languages.svg" width="49%" alt="Most used languages" />
-  <img src="https://raw.githubusercontent.com/Sage9643/Sage9643/output/activity.svg" width="49%" alt="Contribution activity, last 30 days" />
+  <a href="https://github.com/Sage9643?tab=repositories"><img src="https://raw.githubusercontent.com/Sage9643/Sage9643/output/languages.svg" width="49%" alt="Most used languages" /></a>
+  <a href="https://github.com/Sage9643"><img src="https://raw.githubusercontent.com/Sage9643/Sage9643/output/activity.svg" width="49%" alt="Contribution activity, last 30 days" /></a>
 </p>
 <p align="center">
-  <picture>
+  <a href="https://github.com/Sage9643"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sage9643/Sage9643/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/Sage9643/Sage9643/output/snake.svg" width="100%" alt="A snake eating my contribution graph" />
-  </picture>
+  </picture></a>
 </p>
 <p align="center"><sub>🐍 The snake eats my contribution graph · cards refresh twice a day</sub></p>
 
