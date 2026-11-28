@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/lishikamarwah"><img src="https://img.shields.io/badge/LinkedIn-lishikamarwah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b26" alt="LinkedIn" /></a>
   <a href="mailto:lishika9643@gmail.com"><img src="https://img.shields.io/badge/Email-lishika9643-f7768e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b26" alt="Email" /></a>
+  <a href="https://sage9643.github.io/Sage9643/"><img src="https://img.shields.io/badge/Portfolio-Enter_my_world-ffb347?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=1a1b26" alt="3D portfolio" /></a>
   <a href="https://leetcode.com/u/Sage9643/"><img src="https://img.shields.io/badge/LeetCode-Sage9643-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1b26" alt="LeetCode" /></a>
   <a href="https://github.com/Sage9643"><img src="https://komarev.com/ghpvc/?username=Sage9643&label=Visitors&color=bb9af7&style=for-the-badge&labelColor=1a1b26" alt="Profile visitors" /></a>
 </p>
