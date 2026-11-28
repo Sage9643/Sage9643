@@ -100,6 +100,11 @@ async function fetchData() {
     for (const w of cal.weeks) for (const day of w.contributionDays) days.set(day.date, day.contributionCount);
   }
   for (const w of cc.contributionCalendar.weeks) for (const day of w.contributionDays) days.set(day.date, day.contributionCount);
+  // A full-year query also returns the rest of the current year as zero-count days.
+  // The default calendar ends today, so drop anything after its last day.
+  const lastWeek = cc.contributionCalendar.weeks.at(-1).contributionDays;
+  const today = lastWeek.at(-1).date;
+  for (const date of [...days.keys()]) if (date > today) days.delete(date);
 
   const langs = new Map();
   let stars = 0;
