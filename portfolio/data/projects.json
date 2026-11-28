@@ -1,0 +1,187 @@
+[
+  {
+    "id": "isbt",
+    "name": "ISBT Digital Twin",
+    "tag": "Simulation",
+    "when": "Dec 2025",
+    "color": "#ffb21f",
+    "tl": "Delhi's busiest bus terminal, simulated",
+    "desc": "A high-fidelity digital twin of ISBT Kashmere Gate that models unstructured traffic: rickshaws, buses, bikes, jaywalkers, potholes and lane closures.",
+    "built": [
+      "Road network built from real OpenStreetMap data",
+      "Python-automated SUMO scenarios with mixed traffic",
+      "Optimized signal timing: mean trip 151.65s → 143.85s (5.1% faster)"
+    ],
+    "lesson": "Indian traffic breaks textbook lane models; realism came from simulating the chaos, not ignoring it.",
+    "stack": [
+      "Python",
+      "SUMO",
+      "MATLAB",
+      "OpenStreetMap",
+      "Figma"
+    ],
+    "next": "+ JavaScript · DOM events",
+    "live": "https://github.com/Sage9643/High-Fidelity-Road-Network-Sim/blob/main/Media/isbt_simulation_demo.mp4",
+    "liveLabel": "Demo video",
+    "code": "https://github.com/Sage9643/High-Fidelity-Road-Network-Sim",
+    "repo": "High-Fidelity-Road-Network-Sim"
+  },
+  {
+    "id": "moodshield",
+    "name": "MoodShield",
+    "tag": "Browser extension",
+    "when": "Jan 2026",
+    "color": "#e0479e",
+    "tl": "A privacy-first filter for triggering content",
+    "desc": "A Chrome extension that blurs or removes video cards with triggering titles on platforms like YouTube, based on the moods you choose to block.",
+    "built": [
+      "Event-driven engine on the MutationObserver API",
+      "Handles infinite scroll and dynamic page loads",
+      "Near-zero CPU when idle, no polling loops"
+    ],
+    "lesson": "Watching the DOM beats polling it: the script sleeps until new nodes appear, does O(n) work, then sleeps again.",
+    "stack": [
+      "JavaScript",
+      "Chrome APIs",
+      "MutationObserver"
+    ],
+    "next": "+ ML pipelines · FastAPI · React",
+    "live": "https://github.com/Sage9643/MoodShield#-installation",
+    "liveLabel": "Install",
+    "code": "https://github.com/Sage9643/MoodShield",
+    "repo": "MoodShield"
+  },
+  {
+    "id": "parkwise",
+    "name": "ParkWise AI",
+    "tag": "Hackathon · Flipkart Gridlock",
+    "when": "Jun 2026",
+    "color": "#3d8bff",
+    "tl": "Finding illegal-parking hotspots before they jam the city",
+    "desc": "Patrol-based enforcement is reactive. ParkWise uses ML and geospatial analytics on Bengaluru violation data to find hotspots, predict severity and rank where enforcement matters most.",
+    "built": [
+      "Gradient-boosting severity classifier with a feature pipeline",
+      "Hotspot index and enforcement priority engine",
+      "React dashboard backed by a cached FastAPI service"
+    ],
+    "lesson": "Hotspots only matter if they turn into action, so the priority engine mattered as much as the model.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "scikit-learn",
+      "Tailwind"
+    ],
+    "next": "+ MERN · payments · Docker",
+    "live": "https://park-wise-ai.vercel.app/",
+    "code": "https://github.com/Sage9643/Flipkart-Gridlock",
+    "repo": "Flipkart-Gridlock"
+  },
+  {
+    "id": "eknaipehal",
+    "name": "Ek Nai Pehal",
+    "tag": "Full-stack MERN",
+    "when": "Aug 2026",
+    "color": "#ff7a2f",
+    "tl": "Digitizing an NGO, end to end",
+    "desc": "A full NGO platform: visitors explore initiatives, volunteer, donate and chat with an AI assistant, while admins manage everything from a secure dashboard.",
+    "built": [
+      "Admin CMS for events, gallery, volunteers and donations",
+      "Razorpay payments with PDF receipts and certificates",
+      "Gemini-powered assistant, containerized with Docker"
+    ],
+    "lesson": "Real users aren't developers: the admin side needed as much design care as the public site.",
+    "stack": [
+      "MongoDB",
+      "Express",
+      "React",
+      "Node.js",
+      "Razorpay",
+      "Gemini",
+      "Docker"
+    ],
+    "next": "+ XGBoost · explainable AI",
+    "live": "https://ek-nai-pehal-ngo-platform.vercel.app",
+    "code": "https://github.com/Sage9643/Ek-Nai-Pehal-NGO-Platform",
+    "repo": "Ek-Nai-Pehal-NGO-Platform"
+  },
+  {
+    "id": "fraudlens",
+    "name": "FraudLens AI",
+    "tag": "Explainable ML",
+    "when": "Sep 2026",
+    "color": "#8b6bff",
+    "tl": "Fraud detection you can actually explain",
+    "desc": "An end-to-end platform to score transactions, understand every prediction, process datasets in bulk and watch fraud trends on dashboards.",
+    "built": [
+      "XGBoost model trained with SMOTE for class imbalance",
+      "SHAP explanations for each prediction",
+      "Bulk CSV scoring and interactive dashboards"
+    ],
+    "lesson": "A model nobody can question won't be trusted: explainability is a product feature, not a research extra.",
+    "stack": [
+      "React",
+      "FastAPI",
+      "XGBoost",
+      "SHAP",
+      "SQLite",
+      "Tailwind"
+    ],
+    "next": "+ queues · fault tolerance · CI",
+    "live": "https://fraudlens-ai-nu.vercel.app/",
+    "code": "https://github.com/Sage9643/FraudLens-AI",
+    "repo": "FraudLens-AI"
+  },
+  {
+    "id": "deadletter",
+    "name": "DeadLetter",
+    "tag": "Distributed systems",
+    "when": "Oct 2026",
+    "color": "#ff5a3c",
+    "tl": "A failure-recovery platform for async jobs",
+    "desc": "Jobs fail halfway, brokers go down, messages arrive twice. DeadLetter knows when to stop retrying, where to park work it can't process, and how to replay it safely once things are fixed.",
+    "built": [
+      "Retries with capped exponential backoff, then dead-lettering",
+      "Race-safe replay and duplicate-delivery protection",
+      "Tested against real PostgreSQL and RabbitMQ outages, with CI"
+    ],
+    "lesson": "PostgreSQL is the source of truth, not the queue: a worker only ACKs after the database write lands, so a crash means redelivery, never silent loss.",
+    "stack": [
+      "Node.js",
+      "Express",
+      "RabbitMQ",
+      "PostgreSQL",
+      "Docker",
+      "WebSockets"
+    ],
+    "next": "+ ranking · recommender systems",
+    "live": "https://deadletter-dashboard.onrender.com",
+    "code": "https://github.com/Sage9643/DeadLetter-Distributed-Failure-Recovery-Platform",
+    "repo": "DeadLetter-Distributed-Failure-Recovery-Platform"
+  },
+  {
+    "id": "detour",
+    "name": "Detour",
+    "tag": "Recommender",
+    "when": "Oct 2026",
+    "color": "#18c5b0",
+    "tl": "GitHub repos you wouldn't find on your own",
+    "desc": "Most recommenders return the same famous repos. Detour scores relevance, novelty and diversity separately, so every list has something genuinely new.",
+    "built": [
+      "Semantic relevance gate, then novelty scoring",
+      "MMR reranking with an owner cap for diverse lists",
+      "GitHub search cached in PostgreSQL for rate-limit resilience"
+    ],
+    "lesson": "Relevance, novelty and diversity are three different properties, and each belongs to a different stage of the pipeline.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLAlchemy"
+    ],
+    "live": "https://detour-pink.vercel.app/",
+    "code": "https://github.com/Sage9643/detour",
+    "repo": "detour"
+  }
+]

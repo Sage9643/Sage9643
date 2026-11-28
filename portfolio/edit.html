@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit portfolio numbers</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--gold:#ffb347;--line:rgba(255,255,255,.14);--dim:rgba(255,255,255,.7)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#14152a;color:#fff;font:16px/1.5 "Space Grotesk",system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,16px)}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.05;margin:0 0 8px;letter-spacing:-.02em}
+p{color:var(--dim);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px;margin:24px 0}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color:var(--dim)}
+input{font:16px "JetBrains Mono",monospace;color:#fff;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-height:44px}
+input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.wide{grid-column:1/-1}
+pre{background:#0d0e1d;border:1px solid var(--line);border-radius:14px;padding:16px;overflow-x:auto;font:13px/1.5 "JetBrains Mono",monospace;color:#ffd9a0}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+button,a.btn{font:inherit;font-weight:700;font-size:14px;min-height:44px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.1);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.pri{background:var(--gold);color:#1a1424;border-color:var(--gold)}
+ol{color:var(--dim);padding-left:20px}
+.ok{color:#5dffb0;font-size:14px;min-height:20px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Edit portfolio numbers</h1>
+  <p>These are the DSA numbers shown on your site (from your Codolio profile). Change what you need, then save the result to GitHub; the site rebuilds itself within a couple of minutes. Leave a box empty to use the live LeetCode number instead.</p>
+  <form id="f" class="grid" autocomplete="off"></form>
+  <div class="row">
+    <button class="pri" id="copy" type="button">Copy JSON</button>
+    <a class="btn" id="gh" href="https://github.com/Sage9643/Sage9643/edit/main/portfolio/data/manual.json" target="_blank" rel="noopener">Open manual.json on GitHub ↗</a>
+    <a class="btn" href="https://github.com/Sage9643/Sage9643/edit/main/portfolio/data/projects.json" target="_blank" rel="noopener">Edit projects ↗</a>
+  </div>
+  <div class="ok" id="ok" role="status"></div>
+  <ol>
+    <li>Edit the boxes and press <b>Copy JSON</b>.</li>
+    <li>Open manual.json on GitHub, select everything, paste, and press <b>Commit changes</b>.</li>
+    <li>The site redeploys automatically. LeetCode badges, rating and repo activity refresh on their own every 6 hours.</li>
+  </ol>
+  <pre id="out"></pre>
+</main>
+<script>
+{
+const FIELDS=[["problemsSolved","Problems solved","number"],["activeDays","Active days","number"],["maxStreak","Max streak (days)","number"],["contests","Contests attended","number"],
+  ["rating","LeetCode rating","number"],["ratingTitle","Rating title (e.g. Knight)","text"],["difficulty.easy","Easy solved","number"],["difficulty.medium","Medium solved","number"],
+  ["difficulty.hard","Hard solved","number"],["topTopic","Top topic","text"],["bestContest","Best contest","text",1],["currentlyLearning","Currently learning","text",1]];
+const f=document.getElementById("f"),out=document.getElementById("out");let data={};
+const get=(o,k)=>k.split(".").reduce((a,b)=>a&&a[b],o);
+const set=(o,k,v)=>{const p=k.split(".");let a=o;p.slice(0,-1).forEach(x=>a=a[x]=a[x]||{});a[p.at(-1)]=v};
+f.innerHTML=FIELDS.map(([k,l,t,w])=>`<label class="${w?"wide":""}">${l}<input id="${k}" type="${t}" ${t==="number"?'inputmode="numeric"':''}></label>`).join("");
+function render(){const o=JSON.parse(JSON.stringify(data));FIELDS.forEach(([k,,t])=>{const v=document.getElementById(k).value.trim();set(o,k,v===""?null:t==="number"?Number(v):v)});out.textContent=JSON.stringify(o,null,2);return o}
+fetch("data/manual.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>{data=j||{};FIELDS.forEach(([k])=>{const v=get(data,k);document.getElementById(k).value=v??""});render()});
+f.addEventListener("input",render);
+document.getElementById("copy").onclick=async()=>{const txt=JSON.stringify(render(),null,2);try{await navigator.clipboard.writeText(txt);document.getElementById("ok").textContent="Copied. Now paste it into manual.json on GitHub."}catch{document.getElementById("ok").textContent="Copy was blocked: select the text below and copy it."}};
+}
+</script>
+</body>
+</html>

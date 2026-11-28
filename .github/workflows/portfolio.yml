@@ -1,0 +1,59 @@
+name: Portfolio site
+
+# Rebuilds the 3D portfolio with fresh LeetCode + GitHub data every 6 hours,
+# and whenever anything in portfolio/ changes (e.g. after editing data/manual.json).
+# Publishes to GitHub Pages: https://sage9643.github.io/Sage9643/
+# One-time setup: repo Settings → Pages → Source: "GitHub Actions".
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "portfolio/**"
+      - ".github/workflows/portfolio.yml"
+      - ".github/scripts/portfolio-data.mjs"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build site with live data
+        run: node .github/scripts/portfolio-data.mjs _site
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+          LC_USER: Sage9643
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

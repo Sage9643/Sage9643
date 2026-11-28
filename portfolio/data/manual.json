@@ -1,0 +1,17 @@
+{
+  "_help": "Numbers shown on the site (from your Codolio profile). Set any value to null to use the live LeetCode number instead.",
+  "problemsSolved": 1112,
+  "activeDays": 520,
+  "maxStreak": 135,
+  "contests": 29,
+  "rating": 1907,
+  "ratingTitle": "Knight",
+  "difficulty": {
+    "easy": 280,
+    "medium": 652,
+    "hard": 84
+  },
+  "topTopic": "Arrays",
+  "bestContest": "Biweekly 189, rank 622 (Aug 2026)",
+  "currentlyLearning": "Advanced DSA · MERN · AI-ML"
+}
