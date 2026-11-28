@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="210" viewBox="0 0 850 210" role="img" aria-label="Hi, I'm Lishika. Full-stack developer, ML engineer, systems builder and competitive programmer.">
+  <title>Hi, I'm Lishika</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1b26"/>
+      <stop offset="1" stop-color="#24283b"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#bb9af7"/>
+      <stop offset=".5" stop-color="#7aa2f7"/>
+      <stop offset="1" stop-color="#7dcfff"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#2f334d"/>
+    </pattern>
+    <radialGradient id="glow" cx=".82" cy=".5" r=".45">
+      <stop offset="0" stop-color="#bb9af7" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Typing effect: each role is revealed by a growing clip, then erased. 16s loop, 4s per role. -->
+    <clipPath id="c1"><rect x="40" y="118" height="34" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;260;260;0;0" keyTimes="0;.07;.2;.25;1"/></rect></clipPath>
+    <clipPath id="c2"><rect x="40" y="118" height="34" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;220;220;0;0" keyTimes="0;.25;.32;.45;.5;1"/></rect></clipPath>
+    <clipPath id="c3"><rect x="40" y="118" height="34" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;240;240;0;0" keyTimes="0;.5;.57;.7;.75;1"/></rect></clipPath>
+    <clipPath id="c4"><rect x="40" y="118" height="34" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;290;290;0" keyTimes="0;.75;.82;.95;1"/></rect></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+    .blink{animation:blink 1s steps(1) infinite}
+    .tw{animation:tw 3s ease-in-out infinite}
+    .float{animation:float 6s ease-in-out infinite}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+
+  <rect width="850" height="210" rx="16" fill="url(#bg)"/>
+  <rect width="850" height="210" rx="16" fill="url(#dots)"/>
+  <rect width="850" height="210" rx="16" fill="url(#glow)"/>
+  <rect x=".5" y=".5" width="849" height="209" rx="15.5" fill="none" stroke="#2f334d"/>
+
+  <!-- window chrome -->
+  <circle cx="26" cy="24" r="5" fill="#f7768e"/>
+  <circle cx="44" cy="24" r="5" fill="#e0af68"/>
+  <circle cx="62" cy="24" r="5" fill="#9ece6a"/>
+  <text x="425" y="28" text-anchor="middle" class="mono" font-size="11" fill="#565f89">~/sage9643 — player_1.sh</text>
+
+  <!-- greeting -->
+  <text x="40" y="74" class="mono" font-size="14" fill="#737aa2">&gt; whoami</text>
+  <text x="40" y="112" class="sans" font-size="38" font-weight="800" fill="#c0caf5">Hi, I'm <tspan fill="url(#name)">Lishika</tspan> <tspan font-size="32">👋</tspan></text>
+
+  <!-- rotating roles -->
+  <g class="mono" font-size="18" fill="#9ece6a">
+    <text x="40" y="142" fill="#565f89">$</text>
+    <g transform="translate(18 0)">
+      <text x="40" y="142" clip-path="url(#c1)">full-stack developer</text>
+      <text x="40" y="142" clip-path="url(#c2)">ml engineer</text>
+      <text x="40" y="142" clip-path="url(#c3)">systems builder</text>
+      <text x="40" y="142" clip-path="url(#c4)">competitive programmer</text>
+    </g>
+  </g>
+
+  <!-- footer line -->
+  <text x="40" y="182" class="sans" font-size="13" fill="#737aa2">Engineering student @ IGDTUW · building things that ship</text>
+
+  <!-- player-1 console on the right -->
+  <g class="float">
+    <rect x="606" y="56" width="200" height="118" rx="14" fill="#1f2335" stroke="#3b4261"/>
+    <rect x="620" y="70" width="172" height="56" rx="8" fill="#16161e" stroke="#2f334d"/>
+    <!-- pixel heart -->
+    <g fill="#f7768e" transform="translate(634 84)">
+      <rect x="4" y="0" width="8" height="4"/><rect x="16" y="0" width="8" height="4"/>
+      <rect x="0" y="4" width="28" height="8"/><rect x="4" y="12" width="20" height="4"/>
+      <rect x="8" y="16" width="12" height="4"/><rect x="12" y="20" width="4" height="4"/>
+    </g>
+    <text x="676" y="96" class="mono" font-size="11" fill="#c0caf5">PLAYER 1</text>
+    <text x="676" y="112" class="mono" font-size="11" fill="#9ece6a">READY<tspan class="blink">_</tspan></text>
+    <!-- d-pad + buttons -->
+    <g fill="#3b4261">
+      <rect x="634" y="144" width="24" height="8" rx="2"/>
+      <rect x="642" y="136" width="8" height="24" rx="2"/>
+    </g>
+    <circle cx="760" cy="146" r="7" fill="#bb9af7"/>
+    <circle cx="778" cy="140" r="7" fill="#7aa2f7"/>
+    <text x="706" y="162" text-anchor="middle" class="mono blink" font-size="8" fill="#737aa2">PRESS START</text>
+  </g>
+
+  <!-- twinkling pixels -->
+  <g fill="#7dcfff">
+    <rect class="tw" x="540" y="46" width="3" height="3"/>
+    <rect class="tw" x="572" y="160" width="3" height="3" style="animation-delay:1s"/>
+    <rect class="tw" x="822" y="48" width="3" height="3" style="animation-delay:2s"/>
+    <rect class="tw" x="520" y="120" width="2" height="2" style="animation-delay:.5s"/>
+    <rect class="tw" x="828" y="188" width="2" height="2" style="animation-delay:1.5s"/>
+  </g>
+</svg>
