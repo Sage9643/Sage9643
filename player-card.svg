@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="270" viewBox="0 0 850 270" role="img" aria-label="Lishika&#39;s GitHub player card: level 9, 1032 contributions in the past year">
+<title>Lishika&#39;s GitHub player card: level 9, 1032 contributions in the past year</title>
+<style>
+  .t{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#c0caf5}
+  .m{font-family:'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace}
+  .muted{fill:#737aa2}
+  .fade{opacity:0;animation:fade .6s ease-out forwards}
+  @keyframes fade{to{opacity:1}}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<rect x="0.5" y="0.5" width="849" height="269" rx="14" fill="#1a1b26" stroke="#2f334d"/>
+
+<g class="fade">
+  <text x="28" y="36" class="t m" font-size="11" letter-spacing="2" fill="#bb9af7" font-weight="700">PLAYER CARD</text>
+  <text x="28" y="74" class="t" font-size="30" font-weight="700">Lishika</text>
+  <text x="28" y="98" class="t muted" font-size="13">Full-Stack · ML · Systems</text>
+  <text x="28" y="118" class="t muted" font-size="13">Guild: IGDTUW</text>
+</g>
+<g class="fade" style="animation-delay:.15s">
+  <polygon points="254,30 286,48 286,84 254,102 222,84 222,48" fill="#1f2335" stroke="#bb9af7" stroke-width="2"/>
+  <text x="254" y="58" text-anchor="middle" class="t m" font-size="10" fill="#bb9af7" font-weight="700">LEVEL</text>
+  <text x="254" y="84" text-anchor="middle" class="t" font-size="24" font-weight="800">9</text>
+</g>
+<g class="fade" style="animation-delay:.3s">
+  <text x="28" y="152" class="t m" font-size="11" fill="#737aa2">XP</text>
+  <text x="290" y="152" text-anchor="end" class="t m" font-size="11" fill="#737aa2">42 / 450 → LV 10</text>
+  <rect x="28" y="160" width="262" height="10" rx="5" fill="#1f2335" stroke="#2f334d"/>
+  <rect x="28" y="160" width="24.5" height="10" rx="5" fill="url(#xp)" style="transform-origin:28px 0;animation:grow 1.2s .4s cubic-bezier(.2,.8,.2,1) both"/>
+  <text x="28" y="190" class="t" font-size="11" fill="#3b4261">1 XP per contribution · 1,842 XP all-time</text>
+</g>
+<g class="fade" style="animation-delay:.45s">
+  <text x="28" y="222" class="t m" font-size="11" letter-spacing="2" fill="#ff9e64" font-weight="700">CURRENT QUEST</text>
+  <text x="28" y="244" class="t" font-size="12.5">🎯 Advanced DSA · MERN stack · AI-ML</text>
+</g>
+<defs>
+  <linearGradient id="xp" x1="0" x2="1"><stop offset="0" stop-color="#bb9af7"/><stop offset="1" stop-color="#7dcfff"/></linearGradient>
+</defs>
+<line x1="318" y1="28" x2="318" y2="242" stroke="#2f334d"/><text x="342" y="36" class="t m" font-size="11" letter-spacing="2" fill="#7aa2f7" font-weight="700">STATS</text>
+<g class="fade" style="animation-delay:0.2s">
+  <rect x="342" y="50" width="154" height="60" rx="10" fill="#1f2335" stroke="#2f334d"/>
+  <rect x="342" y="64" width="3" height="32" rx="1.5" fill="#7aa2f7"/>
+  <text x="356" y="69" class="t m" font-size="9" fill="#737aa2" letter-spacing="1">CONTRIBUTIONS</text>
+  <text x="356" y="93" class="t" font-size="20" font-weight="700" fill="#7aa2f7">1,032</text>
+  <text x="488" y="93" text-anchor="end" class="t" font-size="10" fill="#3b4261">past year</text>
+</g>
+<g class="fade" style="animation-delay:0.28s">
+  <rect x="508" y="50" width="154" height="60" rx="10" fill="#1f2335" stroke="#2f334d"/>
+  <rect x="508" y="64" width="3" height="32" rx="1.5" fill="#7dcfff"/>
+  <text x="522" y="69" class="t m" font-size="9" fill="#737aa2" letter-spacing="1">COMMITS</text>
+  <text x="522" y="93" class="t" font-size="20" font-weight="700" fill="#7dcfff">1,017</text>
+  <text x="654" y="93" text-anchor="end" class="t" font-size="10" fill="#3b4261">past year</text>
+</g>
+<g class="fade" style="animation-delay:0.36s">
+  <rect x="674" y="50" width="154" height="60" rx="10" fill="#1f2335" stroke="#2f334d"/>
+  <rect x="674" y="64" width="3" height="32" rx="1.5" fill="#bb9af7"/>
+  <text x="688" y="69" class="t m" font-size="9" fill="#737aa2" letter-spacing="1">PULL REQUESTS</text>
+  <text x="688" y="93" class="t" font-size="20" font-weight="700" fill="#bb9af7">4</text>
+  <text x="820" y="93" text-anchor="end" class="t" font-size="10" fill="#3b4261">past year</text>
+</g>
+<g class="fade" style="animation-delay:0.44s">
+  <rect x="342" y="120" width="154" height="60" rx="10" fill="#1f2335" stroke="#2f334d"/>
+  <rect x="342" y="134" width="3" height="32" rx="1.5" fill="#ff9e64"/>
+  <text x="356" y="139" class="t m" font-size="9" fill="#737aa2" letter-spacing="1">CURRENT STREAK</text>
+  <text x="356" y="163" class="t" font-size="20" font-weight="700" fill="#ff9e64">0d</text>
+  <text x="488" y="163" text-anchor="end" class="t" font-size="10" fill="#3b4261">days in a row</text>
+</g>
+<g class="fade" style="animation-delay:0.52s">
+  <rect x="508" y="120" width="154" height="60" rx="10" fill="#1f2335" stroke="#2f334d"/>
+  <rect x="508" y="134" width="3" height="32" rx="1.5" fill="#e0af68"/>
+  <text x="522" y="139" class="t m" font-size="9" fill="#737aa2" letter-spacing="1">LONGEST STREAK</text>
+  <text x="522" y="163" class="t" font-size="20" font-weight="700" fill="#e0af68">36d</text>
+  <text x="654" y="163" text-anchor="end" class="t" font-size="10" fill="#3b4261">personal best</text>
+</g>
+<g class="fade" style="animation-delay:0.6000000000000001s">
+  <rect x="674" y="120" width="154" height="60" rx="10" fill="#1f2335" stroke="#2f334d"/>
+  <rect x="674" y="134" width="3" height="32" rx="1.5" fill="#9ece6a"/>
+  <text x="688" y="139" class="t m" font-size="9" fill="#737aa2" letter-spacing="1">PUBLIC REPOS</text>
+  <text x="688" y="163" class="t" font-size="20" font-weight="700" fill="#9ece6a">11</text>
+  <text x="820" y="163" text-anchor="end" class="t" font-size="10" fill="#3b4261">0 ★ earned</text>
+</g><text x="342" y="210" class="t m" font-size="11" letter-spacing="2" fill="#9ece6a" font-weight="700">ACHIEVEMENTS</text>
+<text x="830" y="210" text-anchor="end" class="t m" font-size="11" fill="#737aa2">4/6 unlocked</text>
+<g class="fade" style="animation-delay:0.6s" opacity="1">
+  <title>On Fire: 7-day streak (unlocked)</title>
+  <rect x="342" y="220" width="78" height="30" rx="15" fill="#1f2335" stroke="#9ece6a" />
+  <text x="358" y="240" text-anchor="middle" font-size="13">🔥</text>
+  <text x="371" y="239" class="t" font-size="9.5" font-weight="600" fill="#c0caf5">On Fire</text>
+</g>
+<g class="fade" style="animation-delay:0.6699999999999999s" opacity="1">
+  <title>Steady: 30-day streak (unlocked)</title>
+  <rect x="424" y="220" width="78" height="30" rx="15" fill="#1f2335" stroke="#9ece6a" />
+  <text x="440" y="240" text-anchor="middle" font-size="13">🗓️</text>
+  <text x="453" y="239" class="t" font-size="9.5" font-weight="600" fill="#c0caf5">Steady</text>
+</g>
+<g class="fade" style="animation-delay:0.74s" opacity="1">
+  <title>Century: 100 contributions / yr (unlocked)</title>
+  <rect x="506" y="220" width="78" height="30" rx="15" fill="#1f2335" stroke="#9ece6a" />
+  <text x="522" y="240" text-anchor="middle" font-size="13">⚡</text>
+  <text x="535" y="239" class="t" font-size="9.5" font-weight="600" fill="#c0caf5">Century</text>
+</g>
+<g class="fade" style="animation-delay:0.81s" opacity="1">
+  <title>Shipper: 10 public repos (unlocked)</title>
+  <rect x="588" y="220" width="78" height="30" rx="15" fill="#1f2335" stroke="#9ece6a" />
+  <text x="604" y="240" text-anchor="middle" font-size="13">🚀</text>
+  <text x="617" y="239" class="t" font-size="9.5" font-weight="600" fill="#c0caf5">Shipper</text>
+</g>
+<g class="fade" style="animation-delay:0.88s" opacity="0.38">
+  <title>Team Up: 10 pull requests / yr (locked)</title>
+  <rect x="670" y="220" width="78" height="30" rx="15" fill="#1a1b26" stroke="#3b4261" stroke-dasharray="3 3"/>
+  <text x="686" y="240" text-anchor="middle" font-size="13">🔒</text>
+  <text x="699" y="239" class="t" font-size="9.5" font-weight="600" fill="#737aa2">Team Up</text>
+</g>
+<g class="fade" style="animation-delay:0.95s" opacity="0.38">
+  <title>Stellar: 10 stars earned (locked)</title>
+  <rect x="752" y="220" width="78" height="30" rx="15" fill="#1a1b26" stroke="#3b4261" stroke-dasharray="3 3"/>
+  <text x="768" y="240" text-anchor="middle" font-size="13">🔒</text>
+  <text x="781" y="239" class="t" font-size="9.5" font-weight="600" fill="#737aa2">Stellar</text>
+</g>
+</svg>
